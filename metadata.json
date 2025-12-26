@@ -1,0 +1,7 @@
+{
+  "name": "MomentFlow AI Storyboarder",
+  "description": "An intelligent storyboard generation tool that analyzes reference images and creates consistent multi-angle cinematic shots using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
